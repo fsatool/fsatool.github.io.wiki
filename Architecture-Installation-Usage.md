@@ -2,7 +2,7 @@
 # Software Architecture 
 
 
-![](D:\temp\152220_c0d108ef_9325662.webp)
+![png](D:\temp\152220_c0d108ef_9325662.webp)
 
 
 # Installation
