@@ -1,4 +1,4 @@
-# Structure optimization
+
 
 To do a structure optimization for a molecule, a sim namelist with some required parameters must be provided in an input file.
 ```
