@@ -1,4 +1,4 @@
-# Enhanced sampling
+
 
 In the sim namielist, if task="flood", FSATOOL performs a standard ABMD2, well-tempered ABMD5 or mixing REMD4 simulation. The follow parameters in the flood namelist are for the standard ABMD and well-tempered ABMD simulation.
 ```
