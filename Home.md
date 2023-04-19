@@ -1,7 +1,7 @@
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/0623/101451_e73fa257_9325662.jpeg "fsatool_ppt.jpg")
 
 
-FSATOOL (short for "Fast Sampling and Analysis Tool") is a molecular dynamics simulation and trajectory data analysis program. It is developed by Chen, Changjun's group in Huazhong University of Science and Technology.
+FSATOOL (short for "Fast Sampling and Analysis Tool") is a molecular dynamics simulation and trajectory data analysis program. It is developed by Chen, Changjun's group.
 
 # Owner & Supervisor
 
