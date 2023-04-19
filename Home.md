@@ -44,6 +44,8 @@ current version:     [FSATOOL 2.0 (2021)](https://gitee.com/chen_changjun/fsatoo
 previous version:    [FSATOOL 1.0 (2019)](https://fsatool.github.io/)
 
 # Contact Information
+```
   Associate Prof. **Chen, Changjun**
   Email: **cjchen@hust.edu.cn**
+```
 
