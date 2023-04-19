@@ -1,8 +1,10 @@
 * [FSATOOL-2.0-Welcome](https://github.com/fsatool/fsatool.github.io/wiki/Home)
 * [Architecture-Installation-Usage](https://github.com/fsatool/fsatool.github.io/wiki/Architecture-Installation-Usage)
+
+
 ## Simulation module
 
-* [Structure optimization](https://github.com/fsatool/fsatool.github.io/wiki/Structure optimization)
+* [Structure optimization](https://github.com/fsatool/fsatool.github.io/wiki/Structure)
 * [Molecular dynamics simulation](https://github.com/fsatool/fsatool.github.io/wiki/Molecular dynamics simulation)
 * [Enhanced sampling](https://github.com/fsatool/fsatool.github.io/wiki/Enhanced sampling)
 
