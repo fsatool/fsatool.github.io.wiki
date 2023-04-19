@@ -4,17 +4,17 @@
 
 ## Simulation module
 
-* [Structure optimization](https://github.com/fsatool/fsatool.github.io/wiki/Structure)
-* [Molecular dynamics simulation](https://github.com/fsatool/fsatool.github.io/wiki/Molecular dynamics simulation)
-* [Enhanced sampling](https://github.com/fsatool/fsatool.github.io/wiki/Enhanced sampling)
+* [Structure optimization](https://github.com/fsatool/fsatool.github.io/wiki/Structure-optimization)
+* [Molecular dynamics simulation](https://github.com/fsatool/fsatool.github.io/wiki/Molecular-dynamics-simulation)
+* [Enhanced sampling](https://github.com/fsatool/fsatool.github.io/wiki/Enhanced-sampling)
 
 ## MSM module
 
-* [MSM module](https://github.com/fsatool/fsatool.github.io/wiki/MSM module)
+* [MSM module](https://github.com/fsatool/fsatool.github.io/wiki/MSM-module)
 
 ## Analysis module
 
-* [1. Free energy calculation](https://github.com/fsatool/fsatool.github.io/wiki/1. Free energy calculation)
+* [1. Free energy calculation](https://github.com/fsatool/fsatool.github.io/wiki/1.-Free-energy-calculation)
 * [2. Residue-residue interaction analysis](https://github.com/fsatool/fsatool.github.io/wiki/2. Residue-residue interaction analysis)
 * [3. Collective variables calculation](https://github.com/fsatool/fsatool.github.io/wiki/3. Collective variables calculation)
 * [4. Data Dimensionality reduction](https://github.com/fsatool/fsatool.github.io/wiki/4. Data Dimensionality reduction)
