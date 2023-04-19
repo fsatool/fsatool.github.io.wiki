@@ -5,7 +5,7 @@ We provide a graphical user interface for the MM-PBSA calculation by SurfPB. It 
 * Download [Visual SurfPB.tcl](https://gitee.com/chen_changjun/fsatool-2.0/tree/master/Example/example_for_SurfPB) and some related example files (pep.top, pep.pqr, pep.crd, pep.ascii, pep13.ascii, pep24.ascii)
 * Download [Tcl3D Starpacks](http://www.tcl3d.org/html/download.html) and unzip the compressed file.
 * Launch Tcl3D and run the command "source Visual SurfPB.tcl". It will start a SurfPB graphical user interface.
-![输入图片说明](https://foruda.gitee.com/images/1667534336515829462/519a75cc_9325662.jpeg "fig.jpg")
+![输入图片说明](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/3.jpg)
 
 
 # Load data files
@@ -38,9 +38,9 @@ We provide a graphical user interface for the MM-PBSA calculation by SurfPB. It 
 
 # Start to do the calculation
   When all the settings above are done, user can click the "Calculate" button to start the formal calculation. As the same time, SurfPB launches a command window to show the runtime results, like the atom ranges in each molecule. structure optimization steps and final average binding free energyies on all the snapshots. More detail information are provided in the file "surfpb.out" in the same directory as the coordinate file.
-![输入图片说明](https://foruda.gitee.com/images/1667541716995587955/e8fd8105_9325662.jpeg "fig1.jpg")
+![输入图片说明](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/4.jpg)
 
 # Visualize the electrostatic potentials
 When the calculation is done, users can click the "Draw Surf" or "Draw Mesh" button to see the electrostatic potentials on the solid molecular suface or surface mesh, respectively.
-![输入图片说明](https://foruda.gitee.com/images/1667542758380764882/c36090ad_9325662.jpeg "fig1.jpg")
-![输入图片说明](https://foruda.gitee.com/images/1667542829220198420/f6a04f8a_9325662.jpeg "fig1.jpg")
+![输入图片说明](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/5.jpg)
+![输入图片说明](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/6.jpg)
