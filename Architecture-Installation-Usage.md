@@ -2,7 +2,7 @@
 # Software Architecture 
 
 
-![输入图片说明](https://images.gitee.com/uploads/images/2022/0211/152220_c0d108ef_9325662.jpeg "architecture .jpg")
+![输入图片说明](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/2.jpg)
 
 
 # Installation
