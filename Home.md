@@ -20,10 +20,11 @@ Associate Prof. **Chen, Changjun**
 # Software Functions
 
 * GPU-accelerated molecular dynamics simulation
-* enhanced sampling in collective variable space and temperature space
+* Enhanced sampling in collective variable space and temperature space
 * Markov state model analysis
-* free energy calculation
-* residue-residue contact analysis and Φ-value calculation
+* Free energy calculation (solvation free enregy, binding free energy)
+* Normal mode analysis
+* Dimension reduction
 
 # Publications
 ```
@@ -44,8 +45,6 @@ current version:     [FSATOOL 2.0 (2021)](https://gitee.com/chen_changjun/fsatoo
 previous version:    [FSATOOL 1.0 (2019)](https://fsatool.github.io/)
 
 # Contact Information
-```
-  Associate Prof. **Chen, Changjun**
-  Email: **cjchen@hust.edu.cn**
-```
+  * Associate Prof. **Chen, Changjun**
+  * Email: **cjchen@hust.edu.cn**
 
