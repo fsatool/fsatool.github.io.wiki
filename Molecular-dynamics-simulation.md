@@ -1,4 +1,4 @@
-# Molecular dynamics simulation
+
 
 The following parameters in the sim namelist are for a standard MD simulation.
 ```
