@@ -46,8 +46,4 @@ previous version:    [FSATOOL 1.0 (2019)](https://fsatool.github.io/)
 # Contact Information
   Associate Prof. **Chen, Changjun**
   Email: **cjchen@hust.edu.cn**
-  School of Physics
-  Huazhong University of Science and Technology
-  Wuhan 430074, Hubei, China
-
 
