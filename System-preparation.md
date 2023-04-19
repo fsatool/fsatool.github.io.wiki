@@ -19,7 +19,7 @@ As an application of FSATOOL, we perform simulations and analyses for a mini-pro
     quit
 ```
 It first puts the trpcage into a periodic box of waters and then generates a topology file "1l2y.top" and a coordinate file "1l2y.crd" from the AMBER ff14SB force file. The following figure shows the prepared system. It is produced by [VMD](https://www.ks.uiuc.edu/Research/vmd/).
-![输入图片说明](https://foruda.gitee.com/images/1661926547694978900/d7a5df9d_9325662.jpeg "1l2y.jpg")
+![输入图片说明](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/7.jpg)
 
 # Step 3. Structure optimization
 
