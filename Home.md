@@ -23,7 +23,7 @@ Associate Prof. **Chen, Changjun**
 * GPU-accelerated molecular dynamics simulation
 * Enhanced sampling in collective variable space and temperature space
 * Markov state model analysis
-* Free energy calculation (solvation free enregy, binding free energy)
+* Free energy calculation (solvation free energy, binding free energy)
 * Normal mode analysis
 * Dimension reduction
 
