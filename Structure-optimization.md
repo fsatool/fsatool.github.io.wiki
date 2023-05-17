@@ -14,7 +14,7 @@ To do a structure optimization for a molecule, a sim namelist with some required
     igb=1			! specify the implicit solvent model
  				! igb=0: vacuum (default)
                                 ! igb=1: GBNeck2 model
-    saltcon=0.1			! ion concentration in the implicit solvent (M/L), default 0.0
+    saltcon=0.1			! ion concentration in the implicit solvent (unit M), default 0.0
     igbsa=1			! specify the nonpolar solvation model in implicit solvent
                                 ! igbsa=0: none
                                 ! igbsa=1: pwSASA model
