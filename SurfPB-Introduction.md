@@ -49,7 +49,7 @@ Here the last argument "inputfile" is optional (default surfpb.in), it contains 
                                      ! if there is no 0 in molarray, like molarray = 1, 2, then
                                      ! the system is assumed as a monomer. SurfPB just doest
                                      ! solvation free energy calculation.
-    saltcon = 0.100                  ! ion concentration in solution (unit M/L) (default 0.0)
+    saltcon = 0.100                  ! ion concentration in solution (unit M) (default 0.0)
     epsin = 1.0                      ! dielectric constants in the solute
     epsout = 80.0                    ! dielectric constants in the solvent
     temperature = 298.15             ! temperature (unit K)(default 298.15)
