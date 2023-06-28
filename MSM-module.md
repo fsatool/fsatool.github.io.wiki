@@ -37,9 +37,6 @@ The parameters in the namelist are given below.
 ```
 &picksnap
     coorfiles="level_0.nc"		! trajectory file of Cartesian coordinates
-    cvcoorlen=10			! fraction of time lengths recording the structures and 
-					! collective variables
-					! it equals savetrajstep/printcvstep (see sim namelist)
     clusterindex=1,2			! extract all the structures in cluster 1, 2
     stateindex=1,2			! extract all the structures in state 1, 2
     stateclusterindex=1,2		! extract only the central structures of clusters
