@@ -29,10 +29,10 @@ Associate Prof. **Chen, Changjun**
 
 # Publications
 ```
- [1]  Mincong Wu, Jun Liao, Zirui Shu and Changjun Chen
+ [1] Mincong Wu, Jun Liao, Zirui Shu and Changjun Chen
      Enhanced sampling in explicit solvent by deep learning module in FSATOOL.
      J. Comput. Chem., 2023. 44: 1845-1856.
- [2]  Jun Liao, Zirui Shu, Junyong Gao, Mincong Wu and Changjun Chen
+ [2] Jun Liao, Zirui Shu, Junyong Gao, Mincong Wu and Changjun Chen
      SurfPB: A GPU-accelerated electrostatic calculation and visualization tool for biomolecules.
      J. Chem. Inf. Model, 2023. 63: 4490-4496.
  [3] Zirui Shu, Mincong Wu, Jun Liao and Changjun Chen*                                           
