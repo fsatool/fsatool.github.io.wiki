@@ -1,0 +1,38 @@
+The MSM module in FSATOOL has a powerful clustering function. It can do the structure clustering for thousands to millions of molecular structures on a multi-GPU platform. The usage is
+```
+       mpirun -np nproc fsatool msm cluster -i cluster.in
+```
+Here "nproc" is the number of processes used in the calculation. "fsatool", "msm" and "cluster" are just the keywords in the command. All the required parameters must be presented in a file "cluster.in" with the following namelist.
+```
+&cluster
+  ifgpubench=.false.,            ! This is for the comparison between CPU and GPU.
+                                 ! If ifgpubench=.true. the clustering calculations on CPU and GPU use the same random numbers. And only a number of first "npicksnap" snapshots in each cluster are used for the determination of the cluster center. So, GPU and CPU can produce the same clustering results.
+  ncluster=5                     ! Number of clusters in the calculation                            !
+  npicksnap=32                   ! Selection of test centers in a cluster by K-means++ method
+  clustermethod="coordinate"     ! Clustering the molecular structures by K-medoids method 
+  datafile="leveltraj_0.nc"      ! Trajectory files that contain the snapshots of molecules
+           "leveltraj_1.nc"
+  skipinitdata=2                 ! Skip a number of snapshots at the beginning of every trajectory file
+  trajtype=2                     ! Specify the trajectory file in the NetCDF format                         
+  topfile="mol.top"              ! Specify the topology file of a molecule in the AMBER PARM7 format
+  clusterselecttype="calpha"     ! Specify the selection of atoms in a molecule for clustering
+                                 ! It can be allatom, backbone, calpha, sidechain, heavyatom, sideheavy
+  randomseed=-1                  ! The seed for the generation of random numbers
+  icuda = 1                      ! Do the calculations on GPU
+  ifwriteclustersnaps=.write.    ! Write those snapshots in the same cluster to a common file.
+                                 ! For example, "cluster_1.nc" contains all snapshots in the first cluster
+                                 ! If it is .false., only a file named "cluster.out" are generated
+/
+```
+The clustering results are saved in a file named "cluster.out". The data are as follows
+```
+! cluster index of a snapshot,  
+                center snapshot of current cluster
+            1            1                 ! info for snapshot 1
+            2            2                 ! info for snapshot 2
+            1            1                 ! ...
+            4           31
+            5            5
+            5            5
+            5            5
+```
