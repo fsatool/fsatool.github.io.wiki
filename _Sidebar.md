@@ -11,6 +11,7 @@
 ## MSM module
 
 * [MSM module](https://github.com/fsatool/fsatool.github.io/wiki/MSM-module)
+* [Clustering](https://github.com/fsatool/fsatool.github.io/wiki/Clustering)
 
 ## Analysis module
 
