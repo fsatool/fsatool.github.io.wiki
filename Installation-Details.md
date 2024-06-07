@@ -1,0 +1,1 @@
+Environment variables used by FSATOOL can be managed by module command in LINUX
