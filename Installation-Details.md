@@ -1,4 +1,7 @@
-Environment variables used by FSATOOL can be managed by module command in LINUX.
+Environment variables used by FSATOOL can be managed by module in LINUX and imported by the command
+```
+module load nvhpc/22.5 nvhpc/fftw-3.3.9 nvhpc/netcdf-4
+```
 
 # NVHPC module file
 ```
@@ -59,4 +62,32 @@ prepend-path MANPATH $nvcompdir/man
 
 setenv OPAL_PREFIX $nvcommdir/mpi
 setenv FMDIR /home/soft/nvidia-hpc/fm
+```
+
+# FFTW module file
+```
+#%Module1.0
+
+module-whatis "FFTW"
+set topdir /home/soft/nvidia-hpc/fftw-3.3.9
+prepend-path PATH $topdir/bin
+prepend-path LD_LIBRARY_PATH $topdir/lib
+prepend-path LIBRARY_PATH $topdir/lib
+prepend-path C_INCLUDE_PATH $topdir/include
+prepend-path CPLUS_INCLUDE_PATH $topdir/include
+setenv FFTWDIR $topdir
+```
+
+# NETCDF module file
+```
+#%Module1.0
+
+module-whatis "Netcdf4"
+set topdir /home/soft/nvidia-hpc/netcdf-4
+prepend-path PATH $topdir/bin
+prepend-path LD_LIBRARY_PATH $topdir/lib
+prepend-path LIBRARY_PATH $topdir/lib
+#prepend-path MAN_PATH $topdir/share/man
+
+setenv NETCDFDIR $topdir 
 ```
