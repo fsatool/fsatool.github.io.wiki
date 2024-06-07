@@ -1,6 +1,6 @@
-* [FSATOOL-2.0-Welcome](https://github.com/fsatool/fsatool.github.io/wiki/Home)
+* [FSATOOL-Welcome](https://github.com/fsatool/fsatool.github.io/wiki/Home)
 * [Architecture-Installation-Usage](https://github.com/fsatool/fsatool.github.io/wiki/Architecture-Installation-Usage)
-
+* [Installation-Details](https://github.com/fsatool/fsatool.github.io/wiki/Installation-Details)
 
 ## Simulation module
 
