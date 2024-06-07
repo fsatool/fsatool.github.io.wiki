@@ -7,20 +7,15 @@
 
 # Installation
 
-Users can install FSATOOL 2.0 by the following steps.
-
-Step 1.	Install NVIDIA HPC SDK.
-```
-https://developer.nvidia.com/nvidia-hpc-sdk-downloads.
-```
-Step 2.	Compile NetCDF-Fortran and FFTW source codes by the nvfortran compiler.
-```
-NetCDF:		https://www.unidata.ucar.edu/software/netcdf/
-FFTW:		http://fftw.org/
-```
-Step 3.	Set the environment variables NETCDFDIR and FFTWDIR with their directories.
-Step 4.	Change to the FSATOOL directory and compile the source codes with the command "make".
-Step 5.	Copy the generated executable file "fsatool" to any place you want to do the simulation or analysis work.
+Users can install FSATOOL by the following steps.
+1. Install NVIDIA HPC SDK (https://developer.nvidia.com/nvidia-hpc-sdk-downloads).
+2. Compile NetCDF-Fortran and FFTW source codes by the nvfortran compiler.
+   NetCDF (https://www.unidata.ucar.edu/software/netcdf/)
+   FFTW (http://fftw.org/)
+3. Set the environment variables NETCDFDIR and FFTWDIR to their root path.
+4. Download and unzip the FSATOOL source code package.
+5. Change to FSATOOL's root path and compile the source codes by the command "make".
+6. Copy the generated executable file "fsatool" to any place you want to do the simulation or analysis work.
 
 # Usage
 ```
