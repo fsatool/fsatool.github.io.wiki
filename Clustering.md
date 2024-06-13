@@ -1,8 +1,13 @@
+# Clustering Command
+
 The MSM module in FSATOOL has a powerful clustering function. It can do the structure clustering for thousands to millions of molecular structures on a multi-GPU platform. The usage is
 ```
        mpirun -np nproc fsatool msm cluster -i cluster.in
 ```
-Here "nproc" is the number of processes used in the calculation. "fsatool", "msm" and "cluster" are just the keywords in the command. All the required parameters must be presented in a file "cluster.in" with the following namelist.
+Here "nproc" is the number of processes used in the calculation. "fsatool", "msm" and "cluster" are just the keywords in the command. All the required parameters must be presented in a file "cluster.in".
+
+# Clustering parameters
+  The required parameters for clustering are listed in the following namelist.
 ```
 &cluster
   ifgpubench=.false.,            ! This is for the comparison between CPU and GPU.
@@ -24,7 +29,8 @@ Here "nproc" is the number of processes used in the calculation. "fsatool", "msm
                                  ! If it is .false., only a file named "cluster.out" are generated
 /
 ```
-The clustering results are saved in a file named "cluster.out". The data are as follows
+# Clustering Results
+Clustering results are saved in a file named "cluster.out". The data are as follows
 ```
 ! cluster index of a snapshot,  
                 center snapshot of current cluster
@@ -36,3 +42,4 @@ The clustering results are saved in a file named "cluster.out". The data are as 
             5            5
             5            5
 ```
+# Example data for Clustering
