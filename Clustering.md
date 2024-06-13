@@ -30,7 +30,7 @@ Here "nproc" is the number of processes used in the calculation. "fsatool", "msm
 /
 ```
 # Clustering Results
-Clustering results are saved in a file named "cluster.out". The data are as follows
+Clustering results are saved in a file named "cluster.out". The data are explained as follows
 ```
 ! cluster index of a snapshot,  
                 center snapshot of current cluster
@@ -43,3 +43,12 @@ Clustering results are saved in a file named "cluster.out". The data are as foll
             5            5
 ```
 # Example data for Clustering
+The followings are the topology file and trajectory files of a 33-residue fragment in protein Pin1 WW domain mutant. The whole dataset contains 1,400,000 snapshots.
+[Fip35 topology file](http://biophy.hust.edu.cn/new/downloads/fip35_traj_leveltraj.top)
+[trajectory_0 (200,000 snapshots)](http://biophy.hust.edu.cn/new/downloads/fip35_traj_leveltraj_0.nc)
+[trajectory_1 (200,000 snapshots)](http://biophy.hust.edu.cn/new/downloads/fip35_traj_leveltraj_1.nc)
+[trajectory_2 (200,000 snapshots)](http://biophy.hust.edu.cn/new/downloads/fip35_traj_leveltraj_2.nc)
+[trajectory_3 (200,000 snapshots)](http://biophy.hust.edu.cn/new/downloads/fip35_traj_leveltraj_3.nc)
+[trajectory_4 (200,000 snapshots)](http://biophy.hust.edu.cn/new/downloads/fip35_traj_leveltraj_4.nc)
+[trajectory_5 (200,000 snapshots)](http://biophy.hust.edu.cn/new/downloads/fip35_traj_leveltraj_5.nc)
+[trajectory_6 (200,000 snapshots)](http://biophy.hust.edu.cn/new/downloads/fip35_traj_leveltraj_6.nc)
