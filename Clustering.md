@@ -46,7 +46,7 @@ Clustering results are saved in a file named "cluster.out". The data are explain
             5            5
 ```
 # Example data for Clustering
-The followings are the topology file and trajectory files of a 33-residue fragment in protein Pin1 WW domain mutant. The whole dataset contains 1,400,000 snapshots.
+The followings are the topology file and trajectory files of a 33-residue fragment in protein Pin1 WW domain mutant. The whole dataset contains 1,400,000 snapshots. Please copy each URL link to the address bar of your browser and download.
 
 [Fip35 topology file](http://biophy.hust.edu.cn/new/downloads/fip35_traj_leveltraj.top)
 
