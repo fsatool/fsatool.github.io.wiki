@@ -24,9 +24,12 @@ Here "nproc" is the number of processes used in the calculation. "fsatool", "msm
                                  ! It can be allatom, backbone, calpha, sidechain, heavyatom, sideheavy
   randomseed=-1                  ! The seed for the generation of random numbers
   icuda = 1                      ! Do the calculations on GPU
-  ifwriteclustersnaps=.write.    ! Write those snapshots in the same cluster to a common file.
+  ifwriteclustersnaps=.true .    ! Write those snapshots in the same cluster to a common file.
                                  ! For example, "cluster_1.nc" contains all snapshots in the first cluster
                                  ! If it is .false., only a file named "cluster.out" are generated
+  clusterscore="RSI"             ! Clustering score, it can be "RSI" or "DBI"
+                                 ! RSI: Residue Similarity Index 
+                                 ! DBI: Davies-Bouldin Index
 /
 ```
 # Clustering Results
