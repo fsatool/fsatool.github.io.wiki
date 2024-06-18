@@ -1,7 +1,7 @@
 # FSATOOL
 ![FSATOOL icon](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/1.jpg)
 
-FSATOOL (short for "Fast Sampling and Analysis Tool") is a molecular dynamics simulation and trajectory data analysis program. It is developed by Chen, Changjun's group in Huazhong University of Science and Technology.
+**FSATOOL** (short for "Fast Sampling and Analysis Tool") is a molecular dynamics simulation and trajectory data analysis program. It is developed by Chen, Changjun's group in Huazhong University of Science and Technology.
 
 # Authors
 
@@ -22,7 +22,7 @@ FSATOOL (short for "Fast Sampling and Analysis Tool") is a molecular dynamics si
 * Free energy calculation
 * Electrostatic and binding free energy calculation
 * [Molecular structure clustering](https://github.com/fsatool/fsatool.github.io/wiki/Clustering)
-  
+
 # Software Installation
 1. Install NVIDIA HPC SDK (https://developer.nvidia.com/nvidia-hpc-sdk-downloads).
 2. Compile NetCDF-Fortran and FFTW source codes by the nvfortran compiler.
@@ -46,23 +46,27 @@ Execute the command "mpirun -n nproc fsatool modname taskname -i inputfile"
 
    All the available modname, taskname and default input files are listed as follows:
 
-   modname=sim,                           inputfile=sim.in
-   modname=msm,                           inputfile=msm.in
-                     taskname=cluster     inputfile=cluster.in
-                     taskname=lumping     inputfile=lumping.in
-                     taskname=tpt         inputfile=tpt.in
-                     taskname=check       inputfile=check.in
-                     taskname=tram        inputfile=tram.in
-                     taskname=picksnap    inputfile=picksnap.in
-   modname=analysis, taskname=wham,       inputfile=wham.in
-                     taskname=gmm,        inputfile=gmm.in
-                     taskname=freehis,    inputfile=freehis.in
-                     taskname=contactmap, inputfile=contactmap.in
-                     taskname=phi,        inputfile=phi.in
-                     taskname=anm,        inputfile=anm.in
-                     taskname=cv,         inputfile=cv.in
-                     taskname=reducedim,  inputfile=reducedim.in
-                     taskname=deep,       inputfile=deep.in
+   modname=sim,                             inputfile=sim.in
+   modname=msm,                             inputfile=msm.in
+                       taskname=cluster     inputfile=cluster.in
+                       taskname=lumping     inputfile=lumping.in
+                       taskname=tpt         inputfile=tpt.in
+                       taskname=check       inputfile=check.in
+                       taskname=tram        inputfile=tram.in
+                       taskname=picksnap    inputfile=picksnap.in
+   modname=analysis,   taskname=wham,       inputfile=wham.in
+                       taskname=gmm,        inputfile=gmm.in
+                       taskname=freehis,    inputfile=freehis.in
+                       taskname=contactmap, inputfile=contactmap.in
+                       taskname=phi,        inputfile=phi.in
+                       taskname=anm,        inputfile=anm.in
+                       taskname=cv,         inputfile=cv.in
+                       taskname=reducedim,  inputfile=reducedim.in
+                       taskname=deep,       inputfile=deep.in
+   modname=normalmode, taskname=anm         inputfile=anm.in
+                       taskname=qha         inputfile=qha.in
+                       taskname=nma         inputfile=nma.in
+   modname=surfpb,                          inputfile=surfpb.in
 ```
 
 # Publications
@@ -94,7 +98,4 @@ We gratefully acknowledge the support from the National Natural Science Foundati
 # Contact Information
 
 * Associate Prof. **Chen, Changjun**  
-* Email: **cjchen@hust.edu.cn**  
-
-
-
+* Email: **cjchen@hust.edu.cn**
