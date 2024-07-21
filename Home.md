@@ -16,13 +16,19 @@
 
 # Software Functions
 
-* GPU-accelerated molecular dynamics simulation
+* GPU-accelerated molecular dynamics simulation in implicit and explicit solvent
+  ![(fig:enhanced sampling)](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/periodic_box.jpg)
 * Enhanced sampling in collective variable space and temperature space
-* Markov state model analysis
-* Free energy calculation
-* Electrostatic and binding free energy calculation
-* [Molecular structure clustering](https://github.com/fsatool/fsatool.github.io/wiki/Clustering)
-
+  ![(fig:enhanced sampling)](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/enhanced_sampling.jpg)
+* Markov state model analysis and transition path calculation
+  ![(fig:msm)](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/msm.jpg)
+* [Massive molecular structure clustering](https://github.com/fsatool/fsatool.github.io/wiki/Clustering)
+  ![(fig:molecular clustering)](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/cluster.jpg)
+* Electrostatic potential, solvation free energy and binding free energy calculation
+  ![(fig:electrostatics)](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/electrostatics.jpg)
+* Dimensionality reduction and free energy calculation
+  ![(fig:free energy)](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/free_energy.png)
+  
 # Software Installation
 1. Install NVIDIA HPC SDK (https://developer.nvidia.com/nvidia-hpc-sdk-downloads).
 2. Compile NetCDF-Fortran and FFTW source codes by the nvfortran compiler.
