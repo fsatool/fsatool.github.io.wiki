@@ -23,7 +23,7 @@
   ![(fig:enhanced sampling)](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/enhanced_sampling.jpg)
 * Markov state model analysis and transition path calculation
   ![(fig:msm)](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/msm.jpg)
-* [Massive molecular structure clustering](https://github.com/fsatool/fsatool.github.io/wiki/Clustering)
+* [Massive molecular structure clustering with RMSD metric](https://github.com/fsatool/fsatool.github.io/wiki/Clustering)
   ![(fig:molecular clustering)](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/cluster.jpg)
 * Electrostatic potential, solvation free energy and binding free energy calculation
   ![(fig:electrostatics)](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/electrostatics.jpg)
@@ -78,22 +78,25 @@ Execute the command "mpirun -n nproc fsatool modname taskname -i inputfile"
 
 # Publications
 ```
- [1] Mincong Wu, Jun Liao, Zirui Shu and Changjun Chen
+ [1] Junyong Gao, Mincong Wu, Jun Liao, Fanjun Meng, Changjun Chen
+     Clustering one million molecular structures on GPU within seconds.
+     J. Comput. Chem. 2024, https://onlinelibrary.wiley.com/doi/10.1002/jcc.27470
+ [2] Mincong Wu, Jun Liao, Zirui Shu and Changjun Chen
      Enhanced sampling in explicit solvent by deep learning module in FSATOOL.
      J. Comput. Chem., 2023. 44: 1845-1856.
- [2] Jun Liao, Zirui Shu, Junyong Gao, Mincong Wu and Changjun Chen
+ [3] Jun Liao, Zirui Shu, Junyong Gao, Mincong Wu and Changjun Chen
      SurfPB: A GPU-accelerated electrostatic calculation and visualization tool for biomolecules.
      J. Chem. Inf. Model, 2023. 63: 4490-4496.
- [3] Zirui Shu, Mincong Wu, Jun Liao and Changjun Chen                                        
+ [4] Zirui Shu, Mincong Wu, Jun Liao and Changjun Chen                                        
      FSATOOL 2.0: An integrated molecular dynamics simulation and trajectory data analysis program. 
      J. Comput. Chem. 2022. 43: 215-224                                                             
- [4] Haomiao Zhang, Qiankun Gong, Haozhe Zhang, and Changjun Chen                                  
+ [5] Haomiao Zhang, Qiankun Gong, Haozhe Zhang, and Changjun Chen                                  
      FSATOOL: A useful tool to do the conformational sampling and trajectory analysis work for biomolecules.                                                                              
      J. Comput. Chem. 2020, 41, 156-164              
 ```
 
 # Reference Manual
-  The FSATOOL reference manual is on the [website](https://github.com/fsatool/fsatool.github.io/wiki).
+  The FSATOOL reference manual is on the [web page](https://github.com/fsatool/fsatool.github.io/wiki).
 
 # Download
 [FSATOOL](https://github.com/fsatool/fsatool.github.io)
