@@ -19,6 +19,8 @@
 
 * Molecular dynamics simulation in implicit and explicit solvent (GB, PME, GPU acceleration) (Ref.2, Ref.3)
   ![(fig:enhanced sampling)](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/periodic_box.jpg)
+* Collective variable calculation for MD trajectory (Ref.2)
+  ![(fig:collective variable)](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/cv.jpg)
 * Enhanced sampling in collective variable space and temperature space (SMD, REMD, ABMD) (Ref.1, Ref.2, Ref.3)
   ![(fig:enhanced sampling)](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/enhanced_sampling.jpg)
 * Dimensionality reduction and free energy calculation (PCA, TICA, SRV, TAE; GMM, WHAM, MBAR) (Ref.1, Ref.2, Ref.3)
@@ -26,8 +28,8 @@
 * Markov state model analysis and transition path calculation (Ref.1)
   ![(fig:msm)](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/msm.jpg)
 * Electrostatic potential, solvation free energy and binding free energy calculation (MM-PBSA/GBSA, GPU acceleration) (Ref.4)
-  ![(fig:electrostatics)](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/electrostatics.jpg)
-* [Massive molecular structure clustering (one million)](https://github.com/fsatool/fsatool.github.io/wiki/Clustering) (K-medoids, GPU acceleration)(Ref.5)
+  ![(fig:mmpbsa)](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/mmpbsa.jpg)
+* [Massive molecular structure clustering (one million)](https://github.com/fsatool/fsatool.github.io/wiki/Clustering) (K-medoids, GPU acceleration) (Ref.5)
   ![(fig:molecular clustering)](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/cluster.jpg)
 
 # Download
