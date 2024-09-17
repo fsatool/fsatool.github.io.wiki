@@ -89,9 +89,11 @@ It generates a folder named "procinfo". The optimized structure (*.rst) is place
      ./step2_simulation_remd.x
 ```
 It generates many simulation files in the 'procinfo" folder, like the collective variable file (levelinfo_0.txt), coordinate file (leveltraj_0.nc) and restart file (restart_0.rst).
+
 5. Calculate the free energy surface by weighted histogram analysis method (WHAM)
 ```
      ./step3_calculate_free_energy.x
 ```
 It generates three folders. "epot" contains the distribution in the potential energy space at every temperature level, "repkelvinprob" contains the distribution in the temperature space for every replica, "freeenergy" contains the free energy data at every temperature level.
+
 6. We can plot the free energy surface by the MATLAB script **step4_plot_free_energy_matlab.m** in the current directory.
