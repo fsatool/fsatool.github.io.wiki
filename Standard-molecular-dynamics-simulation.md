@@ -98,5 +98,5 @@ It generates three folders. "epot" contains the distribution in the potential en
 
 6. We can plot the free energy surface by the MATLAB script in the current directory.
 ```
-    ./step4_plot_free_energy_matlab.m
+     ./step4_plot_free_energy_matlab.m
 ```
