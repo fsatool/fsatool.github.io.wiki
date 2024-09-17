@@ -66,6 +66,7 @@ During the simulation, FSATOOL records the time, potential energy and collective
 
 The coordinates are saved in the file "leveltraj_0.nc" in the same directory.
 
+# Simulation example by FSATOOL
 Here is a [example](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/remd_simulation_files.tar.bz2) that shows how to do the simulation by FSATOOL. To run the example, we have to do the following steps.
 (1) Unzip the packed file and change the path by
 ```
