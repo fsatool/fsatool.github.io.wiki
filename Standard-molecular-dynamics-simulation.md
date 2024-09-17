@@ -72,7 +72,7 @@ Here is a [example](https://github.com/fsatool/fsatool.github.io/blob/master/ima
 ```
      git clone https://github.com/fsatool/fsatool.github.io
      cp fsatool.github.io/images/manual/remd_simulation_files.tar.bz2 .
-     unzip remd_simulation_files.tar.bz2
+     tar -xjvf remd_simulation_files.tar.bz2
      cd ./remd_simulation_files
 ```
 2. Copy the executable file **fsatool** to the current directory
