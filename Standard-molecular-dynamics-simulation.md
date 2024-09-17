@@ -68,6 +68,7 @@ The coordinates are saved in the file "leveltraj_0.nc" in the same directory.
 
 # Simulation example by FSATOOL
 Here is a [example](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/remd_simulation_files.tar.bz2) that shows how to do the simulation by FSATOOL. To run the example, we have to do the following steps.
+
 (1) Download and unzip the packed file and change path to the directory by
 ```
      unzip remd_simulation_files.tar.bz2
@@ -91,4 +92,5 @@ It generates many simulation files in the 'procinfo" folder, like the collective
 ```
      ./step3_calculate_free_energy.x
 ```
-It generates three folders.
+It generates three folders. "epot" contains the distribution in the potential energy space at every temperature level, "repkelvinprob" contains the distribution in the temperature space for every replica, "freeenergy" contains the free energy data at every temperature level.
+We can plot the free energy surface by the MATLAB script **step4_plot_free_energy_matlab.m** in the current directory.
