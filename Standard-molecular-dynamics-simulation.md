@@ -70,7 +70,8 @@ The coordinates are saved in the file "leveltraj_0.nc" in the same directory.
 Here is a [example](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/remd_simulation_files.tar.bz2) that shows how to do the simulation by FSATOOL. To run the example, we do the following steps.
 1. Download and unzip the packed file and change path to the directory
 ```
-     wget wget https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/remd_simulation_files.tar.bz2
+     git clone https://github.com/fsatool/fsatool.github.io
+     cp fsatool.github.io/images/manual/remd_simulation_files.tar.bz2 .
      unzip remd_simulation_files.tar.bz2
      cd ./remd_simulation_files
 ```
