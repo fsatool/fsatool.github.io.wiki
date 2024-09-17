@@ -68,8 +68,9 @@ The coordinates are saved in the file "leveltraj_0.nc" in the same directory.
 
 # Simulation example by FSATOOL
 Here is a [example](https://github.com/fsatool/fsatool.github.io/blob/master/images/manual/remd_simulation_files.tar.bz2) that shows how to do the simulation by FSATOOL. To run the example, we have to do the following steps.
-(1) Unzip the packed file and change the path by
+(1) Download and unzip the packed file and change path to the directory by
 ```
+     unzip remd_simulation_files.tar.bz2
      cd ./remd_simulation_files
 ```
 (2) Copy the **fsatool** file to the current directory
@@ -80,3 +81,14 @@ Here is a [example](https://github.com/fsatool/fsatool.github.io/blob/master/ima
 ```
      ./step1_optimize.x
 ```
+It generates a folder named "procinfo". The optimized structure (1le1.rst) is placed in the folder.
+(4) Run the replica exchange molecular dynamics (REMD) simulation
+```
+     ./step2_simulation_remd.x
+```
+It generates many simulation files in the 'procinfo" folder, like the collective variable file (levelinfo_0.txt), coordinate file (leveltraj_0.nc) and restart file (restart_0.rst).
+(5) Calculate the free energy surface by weighted histogram analysis method (WHAM)
+```
+     ./step3_calculate_free_energy.x
+```
+It generates three folders.
