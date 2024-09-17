@@ -96,4 +96,7 @@ It generates many simulation files in the 'procinfo" folder, like the collective
 ```
 It generates three folders. "epot" contains the distribution in the potential energy space at every temperature level, "repkelvinprob" contains the distribution in the temperature space for every replica, "freeenergy" contains the free energy data at every temperature level.
 
-6. We can plot the free energy surface by the MATLAB script **step4_plot_free_energy_matlab.m** in the current directory.
+6. We can plot the free energy surface by the MATLAB script in the current directory.
+```
+    ./step4_plot_free_energy_matlab.m
+```
