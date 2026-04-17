@@ -38,7 +38,7 @@ mpiexec -np 1 fsatool sim -i input.in -pdb molecule.pdb -r restart_0.rst
 
 &gnn
   networkfile = "network.txt"     ! graph neural network model
-  molnames = "molecule"               ! molecule name
+  molnames = "molecule"           ! molecule name
 /
 ```
 
