@@ -20,3 +20,18 @@ mpiexec -np 1 fsatool analysis deep -i input.in
   ifbuildedgeatruntime = .false.  ! if false, build all edges when the whole dataset are loaded
 /
 ```
+Here, molnames="molecule" means there are two related files corresponding to the sample molecule. The first is its standard PDB file "molecule.pdb". The second is its coordinate file "molecule.deeptraj" (with atom forces and total energies as labels)
+When the prediction is done. It generates two files. "energy_prediction_result.txt" contains the predicted energies and "force_prediction_result.txt" contains the predicted forces.
+
+# Molecular dynamics simulation
+The molecular dynamics simulation with DeepFF runs as in the case with emperical force field.
+```
+&sim
+  deepmode=2, icuda=1, lagfreq=0.0, maxstep=60, printcvstep=10, savetrajstep=20, deltatime=0.001, kelvin0=300.0, iseed=0, ishake=0
+/
+
+&gnn
+  networkfile = "../../analysis/cuda/test5_gnn/network.txt"
+  molnames = "./data/test"
+/
+```
