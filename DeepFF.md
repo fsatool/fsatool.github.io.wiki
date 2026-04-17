@@ -8,8 +8,8 @@ mpiexec -np 1 fsatool analysis deep -i input.in
   The input parameter file input.in has the following parameters
 ```
 &deep
-  task = "gnnpredict"       ! do graph neural network prediction
-  icudagroup = 1            ! use gpu
+  task = "gnnpredict"       ! do prediction by graph neural network 
+  icudagroup = 1            ! do prediction on GPU
 /
 
 &gnn
