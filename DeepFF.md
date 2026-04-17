@@ -1,4 +1,4 @@
-FSATOOL has a DeeFF module. It implements the [ViSNet](https://github.com/ElwynWang/ViSNet) model for molecular dynamics simulation. The parameters in the model must be trained on PyTorch beforcehand.
+FSATOOL has a DeepFF module. It implements the [ViSNet](https://github.com/ElwynWang/ViSNet) model for molecular dynamics simulation. The parameters in the model must be trained on PyTorch beforcehand.
 
 # Load a trained ViSNet model
   FSATOOL can load a trained ViSNet model by the command
