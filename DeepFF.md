@@ -36,3 +36,5 @@ The molecular dynamics simulation with DeepFF runs as in the case with emperical
   molnames = "test"               ! molecule name
 /
 ```
+
+The running shells for prediction, minimization and simulation are presented [here](https://github.com/fsatool/fsatool.github.io/tree/master/DeepFF).
