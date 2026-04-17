@@ -39,4 +39,6 @@ The molecular dynamics simulation with DeepFF runs as in the case with emperical
 ```
 
 Shell scripts for prediction, minimization and simulation are presented [here](https://github.com/fsatool/fsatool.github.io/tree/master/DeepFF).
-Trained ViSNet models with different layers and hidden channels are presented [here].
+
+Trained ViSNet models with different layers and hidden channels are presented as follows.
+[visnet_model_1l_256emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_1l_256emb.tar.bz2)
