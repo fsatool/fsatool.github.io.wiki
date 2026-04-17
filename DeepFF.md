@@ -27,7 +27,9 @@ When the prediction is done. It generates two files. "energy_prediction_result.t
 The molecular dynamics simulation with DeepFF runs as in the case with emperical force field.
 ```
 &sim
-  deepmode=2, icuda=1, lagfreq=0.0, maxstep=60, printcvstep=10, savetrajstep=20, deltatime=0.001, kelvin0=300.0, iseed=0, ishake=0
+  deepmode=2,
+  ! the following definitions are explained [here](https://github.com/fsatool/fsatool.github.io/wiki/Molecular-dynamics-simulation)
+  icuda=1, lagfreq=0.0, maxstep=60, printcvstep=10, savetrajstep=20, deltatime=0.001, kelvin0=300.0, iseed=0, ishake=0
 /
 
 &gnn
