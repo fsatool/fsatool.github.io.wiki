@@ -7,6 +7,7 @@
 * [Structure optimization](https://github.com/fsatool/fsatool.github.io/wiki/Structure-optimization)
 * [Molecular dynamics simulation](https://github.com/fsatool/fsatool.github.io/wiki/Molecular-dynamics-simulation)
 * [Enhanced sampling](https://github.com/fsatool/fsatool.github.io/wiki/Enhanced-sampling)
+* [DeepFF](https://github.com/fsatool/fsatool.github.io/wiki/DeepFF)
 
 ## MSM module
 
