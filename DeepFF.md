@@ -14,9 +14,10 @@ mpiexec -np 1 fsatool analysis deep -i input.in
 
 &gnn
   networkfile = "network.txt"     ! ViSNet model file
+  molnames = "molecule"           ! moleclecule name
+
   batchsize = 1                   ! batchsize in prediction
   lossfunction = "mae"            ! loss function
-  molnames = "molecule"           ! moleclecule name
   ifbuildedgeatruntime = .false.  ! if false, build all edges when the whole dataset are loaded
 /
 ```
@@ -37,4 +38,5 @@ The molecular dynamics simulation with DeepFF runs as in the case with emperical
 /
 ```
 
-The running shells for prediction, minimization and simulation are presented [here](https://github.com/fsatool/fsatool.github.io/tree/master/DeepFF).
+Shell scripts for prediction, minimization and simulation are presented [here](https://github.com/fsatool/fsatool.github.io/tree/master/DeepFF).
+Trained ViSNet models with different layers and hidden channels are presented [here].
