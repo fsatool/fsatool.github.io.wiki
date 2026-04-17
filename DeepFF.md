@@ -27,6 +27,10 @@ When the prediction is done. It generates two files. "energy_prediction_result.t
 # Molecular dynamics simulation
 The molecular dynamics simulation with DeepFF runs as in the case with emperical force field, see explanations [here](https://github.com/fsatool/fsatool.github.io/wiki/Molecular-dynamics-simulation).
 ```
+mpiexec -np 1 fsatool sim -i input.in -pdb molecule.pdb -r restart_0.rst
+```
+  The input parameter file input.in has the following parameters
+```
 &sim
   deepmode=2,    ! specify the simulation with machine learning force field
   icuda=1, lagfreq=0.0, maxstep=60, printcvstep=10, savetrajstep=20, deltatime=0.001, kelvin0=300.0, iseed=0, ishake=0
