@@ -41,16 +41,17 @@ The molecular dynamics simulation with DeepFF runs as in the case with emperical
 Shell scripts for prediction, minimization and simulation are presented [here](https://github.com/fsatool/fsatool.github.io/tree/master/DeepFF).
 
 Trained ViSNet models with different layers and hidden channels are presented as follows.
+
 [visnet_model_1l_256emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_1l_256emb.tar.bz2)
-[visnet_model_2l_256emb.tar.bz2] visnet_model_2l_256emb.tar.bz2
-[visnet_model_3l_256emb.tar.bz2] visnet_model_3l_256emb.tar.bz2
-[visnet_model_4l_256emb.tar.bz2] visnet_model_4l_256emb.tar.bz2
-[visnet_model_5l_256emb.tar.bz2] visnet_model_5l_256emb.tar.bz2
-[visnet_model_6l_256emb.tar.bz2] visnet_model_6l_256emb.tar.bz2
-[visnet_model_7l_256emb.tar.bz2] visnet_model_7l_256emb.tar.bz2
-[visnet_model_8l_256emb.tar.bz2] visnet_model_8l_256emb.tar.bz2
-[visnet_model_9l_128emb.tar.bz2] visnet_model_9l_128emb.tar.bz2
-[visnet_model_9l_16emb.tar.bz2] visnet_model_9l_16emb.tar.bz2
-[visnet_model_9l_256emb.tar.bz2] visnet_model_9l_256emb.tar.bz2
-[visnet_model_9l_32emb.tar.bz2] visnet_model_9l_32emb.tar.bz2
-[visnet_model_9l_64emb.tar.bz2] visnet_model_9l_64emb.tar.bz2
+[visnet_model_2l_256emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_2l_256emb.tar.bz2)
+[visnet_model_3l_256emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_3l_256emb.tar.bz2)
+[visnet_model_4l_256emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_4l_256emb.tar.bz2)
+[visnet_model_5l_256emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_5l_256emb.tar.bz2)
+[visnet_model_6l_256emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_6l_256emb.tar.bz2)
+[visnet_model_7l_256emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_7l_256emb.tar.bz2)
+[visnet_model_8l_256emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_8l_256emb.tar.bz2)
+[visnet_model_9l_128emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_9l_128emb.tar.bz2)
+[visnet_model_9l_16emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_9l_16emb.tar.bz2)
+[visnet_model_9l_256emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_9l_256emb.tar.bz2)
+[visnet_model_9l_32emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_9l_32emb.tar.bz2)
+[visnet_model_9l_64emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_9l_64emb.tar.bz2)
