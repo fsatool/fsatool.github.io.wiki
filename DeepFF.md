@@ -13,7 +13,7 @@ mpiexec -np 1 fsatool analysis deep -i input.in
 /
 
 &gnn
-  networkfile = "network.txt"     ! ViSNet model file
+  networkfile = "network.txt"     ! graph neural network model
   molnames = "molecule"           ! moleclecule name
 
   batchsize = 1                   ! batchsize in prediction
