@@ -42,7 +42,7 @@ mpiexec -np 1 fsatool sim -i input.in -pdb molecule.pdb -r restart_0.rst
 /
 ```
 
-Shell scripts for prediction, minimization and simulation are presented [here](https://github.com/fsatool/fsatool.github.io/tree/master/DeepFF).
+Shell scripts for prediction, minimization and simulation are presented [here](https://github.com/fsatool/fsatool.github.io/tree/master/ModFiles/DeepFF).
 
 Trained ViSNet models with different layers and hidden channels are presented as follows.
 
