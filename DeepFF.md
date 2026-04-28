@@ -46,7 +46,7 @@ Shell scripts for prediction, minimization and simulation are presented [here](h
 
 Trained ViSNet models with different layers and hidden channels are presented as follows.
 
-[visnet_model_1l_256emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_1l_256emb.tar.bz2) (1l means one layer, 256emb means 256 hidden channels)
+[visnet_model_1l_256emb.tar.bz2](https://github.com/fsatool/fsatool.github.io/blob/master/ModFiles/DeepFF/network_1l_256emb_aspirin.zip) (1l means one layer, 256emb means 256 hidden channels)
 
 [visnet_model_2l_256emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_2l_256emb.tar.bz2)
 
