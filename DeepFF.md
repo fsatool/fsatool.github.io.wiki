@@ -43,31 +43,3 @@ mpiexec -np 1 fsatool sim -i input.in -pdb molecule.pdb -r restart_0.rst
 ```
 
 Shell scripts for prediction, minimization and simulation are presented [here](https://github.com/fsatool/fsatool.github.io/tree/master/ModFiles/DeepFF).
-
-Trained ViSNet models with different layers and hidden channels are presented as follows.
-
-[visnet_model_1l_256emb.tar.bz2](https://github.com/fsatool/fsatool.github.io/blob/master/ModFiles/DeepFF/network_1l_256emb_aspirin.zip) (1l means one layer, 256emb means 256 hidden channels)
-
-[visnet_model_2l_256emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_2l_256emb.tar.bz2)
-
-[visnet_model_3l_256emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_3l_256emb.tar.bz2)
-
-[visnet_model_4l_256emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_4l_256emb.tar.bz2)
-
-[visnet_model_5l_256emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_5l_256emb.tar.bz2)
-
-[visnet_model_6l_256emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_6l_256emb.tar.bz2)
-
-[visnet_model_7l_256emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_7l_256emb.tar.bz2)
-
-[visnet_model_8l_256emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_8l_256emb.tar.bz2)
-
-[visnet_model_9l_128emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_9l_128emb.tar.bz2)
-
-[visnet_model_9l_16emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_9l_16emb.tar.bz2)
-
-[visnet_model_9l_256emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_9l_256emb.tar.bz2)
-
-[visnet_model_9l_32emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_9l_32emb.tar.bz2)
-
-[visnet_model_9l_64emb.tar.bz2](http://biophy.hust.edu.cn/new/downloads/visnet_model_9l_64emb.tar.bz2)
